@@ -81,6 +81,9 @@ button{
     right: 10px;
     z-index: 9999;
 }
+.navmenu li ::after{
+    color: red;
+}
 
 
 /* Mobile Styles (Should Come Last) */

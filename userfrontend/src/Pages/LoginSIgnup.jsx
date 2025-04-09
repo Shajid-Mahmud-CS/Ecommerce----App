@@ -42,7 +42,8 @@ export const LoginSIgnup = () => {
                 const response = await axios.post(`http://localhost:5000/Auth/Login`, info, {headers:{"Content-Type": "application/json"},});
                 alert("Login Successful");
                 setLogedin(true);
-                localStorage.setItem("login",islogedIn);
+                localStorage.setItem("login","true");
+                console.log(localStorage.getItem("login"));
                 localStorage.setItem("user",JSON.stringify(response.data));
                 navigate('/');
 

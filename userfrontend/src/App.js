@@ -11,6 +11,7 @@ import{Cart} from './Pages/Cart'
 import { Footer } from './Components/Footer/Footer';
 import { SignUp } from './Pages/SignUp';
 import './Pages/CSS/LoginSIgnup.css'
+import { ProtectedRoute } from './Components/ProtectedRoute/ProtectedRoute';
 
 function App() {
   
@@ -23,13 +24,13 @@ function App() {
          <Route path="/Addidas"element={<ShoeCategory category="Addidas"/>} />
          <Route path="/Nike"element={<ShoeCategory category="Nike"/>} />
          <Route path="/Puma"element={<ShoeCategory category="Puma"/>} />
-         <Route path ="/ProductDetails/:category/:productid" element={<ProductDetails/>}/>
+         <Route path ="/ProductDetails/:category/:productid" element={<ProtectedRoute><ProductDetails/></ProtectedRoute>}/>
       
-         <Route path='/ProfileSettings' element={<Profile/>}/>
+         <Route path='/ProfileSettings' element={<ProtectedRoute><Profile/></ProtectedRoute>}/>
          <Route path ="/Login" element ={<LoginSIgnup/>}/>
          <Route path ="/Signup" element = {<SignUp/>}/>
-         <Route path="/OrderRequest" element={<OrderDetails />}/>
-         <Route path ="/CartItem" element={<Cart/>}/>
+         <Route path="/OrderRequest" element={<ProtectedRoute><OrderDetails /></ProtectedRoute>}/>
+         <Route path ="/CartItem" element={<ProtectedRoute><Cart/></ProtectedRoute>}/>
          <Route path='/LogOut' element={<LoginSIgnup/>}/>
 
        </Routes>
