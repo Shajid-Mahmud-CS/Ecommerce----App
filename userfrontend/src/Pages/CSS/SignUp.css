@@ -1,0 +1,161 @@
+.signupform{
+    
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.custom-file-upload {
+    display: inline-block;
+    padding: 8px 16px;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid #ccc;
+    color: #8c8c8c;
+    width: 100px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-size: .7rem;
+  }
+  
+  .custom-file-upload:hover {
+    border-color: #888;
+    background: rgba(255, 255, 255, 0.1);
+    color: #000;
+  }
+  
+.signupform video{
+    height: 100vh;
+    width: 100vw;
+    object-fit: cover;
+    z-index: 8;
+}
+.signup-info{
+    z-index: 11;
+    position: absolute;
+    margin-top: 10px;
+    background-color: transparent;
+    width: 35%;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.signup-info h1{
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+.signup-info div{
+    width: 80%;
+    border: 2px solid rgb(156, 156, 156);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    column-gap: 4px;
+}
+.signup-info div img{
+    padding: 0;
+    margin: 0;
+    height: 20px;
+    width: 20px;
+}
+.signup-info div input{
+    width: 100%;
+    height: 35px;
+    outline: none;
+    border: none;
+    background-color: transparent;
+}
+.signup-info button{
+    margin-top: 7px;
+    width: 70%;
+    padding: 5px 0px;
+    background-color: black;
+    color: white;
+    border:none;
+    border-radius: 5px;
+}
+.signup-info p{
+    font-size: .8rem;
+}
+.signup-info p span{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: .8rem;
+    font-weight: 500;
+}
+#img-up{
+    border: none;
+    padding-top: 10px;
+    padding-left: 0;
+    
+}
+
+@media (max-width:480px){
+    .signupform{
+    
+        width: 100%;
+        height: 80vh;
+        display: flex;
+        
+        align-items: center;
+        position: relative;
+    }
+    .signup-info{
+        z-index: 11;
+        position: absolute;
+        margin-top: 10px;
+        background-color: transparent;
+        width: 80%;
+        height: 480px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 5px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .signup-info button{
+        margin-top: 4px;
+        width: 70%;
+        padding: 5px 0px;
+        background-color: black;
+        color: white;
+        border:none;
+        border-radius: 5px;
+        font-size: 1rem;
+    }
+    .signup-info p{
+        font-size: 1rem;
+    }
+    #special{
+        font-size: 1rem;
+    }
+    .signup-info div input{
+        width: 100%;
+        height: 25px;
+        outline: none;
+        border: none;
+    }
+    .signup-info div img{
+        padding: 0;
+        margin: 0;
+        height: 15px;
+        width: 15px;
+    }
+    .signupform video{
+        height: 80vh;
+        width: 100vw;
+        object-fit: cover;
+        z-index: 8;
+    }
+    
+}

@@ -1,0 +1,58 @@
+body{
+    font-family: "Poppins";
+}
+.Related-product{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap:10px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.Related-product h1{
+    padding: 0;
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+.Related-product hr{
+    padding: 0;
+    margin: 0;
+    width: 80%;
+    border:2px solid rgb(232, 231, 231);
+}
+.related {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+    column-gap: 50px; 
+    row-gap: 20px;
+    justify-content: center;
+    width: 100%;
+    max-width: 300px; 
+}
+
+
+@media (max-width: 1024px) {
+    .related {
+        grid-template-columns: repeat(2, 1fr); /* 2 items per row for tablets */
+    }
+}
+@media (max-width: 480px) {
+    .related {
+        grid-template-columns: repeat(3, 1fr); 
+        column-gap:8px; 
+        row-gap: 5px;
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .Related-product h1{
+        padding: 0;
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 400;
+    }
+}

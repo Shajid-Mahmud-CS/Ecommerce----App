@@ -1,0 +1,193 @@
+.shoecategory{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin-bottom: 10px;
+    gap: 15px;
+}
+.row-info{
+    
+    width:80% ;
+    margin-left: 10%;
+    margin-right: 10%;
+    display: flex;
+    flex-direction: row;
+    align-items:center ;
+    position: relative;
+}
+.row-info p{
+    position: absolute;
+    left: 0px;
+}
+.row-info div{
+  margin-right: 20px;
+   position: absolute;
+   right: 0px;
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+}
+.row-info button img{
+    width: 20px;
+    height: 20px;
+    
+}
+.row-info button{
+    width: 120px;
+    height: 40px;
+    font-size: 1rem;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchbar input{
+    border-radius: 10px;
+    border-left: 1px ;
+    border-top: 1px;
+    border-bottom: 1px;
+    width: 500px;
+    padding:0px  15px;
+    height: 38px;
+    border-color:  rgb(210, 210, 210);;
+    font-size: 1rem;
+    padding: 5px 10px;
+    border-right: none;
+    outline: none;
+}
+.searchbar span{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1px solid rgb(0, 0, 0);
+    padding-top: 5px ;
+    padding-bottom: 5px;
+
+    
+}
+.searchbar img{
+    height: 30px;
+    width: 30px;
+}
+
+
+
+.shoecategory .popular-item {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+    column-gap: 30px; 
+    row-gap: 10px;
+    justify-content: center;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 400;
+    
+}
+
+
+@media (max-width: 1024px) {
+   .shoecategory .popular-item {
+        grid-template-columns: repeat(2, 1fr); /* 2 items per row for tablets */
+    }
+}
+@media (max-width: 480px) {
+    .shoecategory .popular-item{
+        margin-top: 20px;
+    }
+    .searchbar{
+        margin-top: 20px;
+    }
+    .shoecategory .popular-item {
+        width: 100%;
+        grid-template-columns: repeat(3, 1fr); 
+        column-gap:8px; 
+        row-gap: 5px;
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .shoecategory .popularproduct h1{
+        padding: 0;
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 400;
+    }
+    .searchbar input{
+        border-radius: 7px;
+        border-left: 1px ;
+        border-top: 1px;
+        border-bottom: 1px;
+        width: 300px;
+        height: 10px;
+        border-color:  rgb(210, 210, 210);;
+        font-size: 1rem;
+        padding: 10px 10px;
+        border-right: none;
+    }
+    .searchbar span{
+        height: 10px;
+        width: 300px;
+        border-radius: 7px;
+        border: 1px solid rgb(210, 210, 210);
+        padding-top:10px ;
+        padding-bottom: 10px;
+    
+        
+    }
+    .searchbar img{
+       
+        height: 20px;
+        width: 20px;
+    }
+    .row-info{
+        margin: 0;
+        height: 40px;
+        width:480px;
+        display: flex;
+        flex-direction: row;
+        align-items:center ;
+        position: relative;
+    }
+    .row-info p{
+        position: absolute;
+        left: 20px;
+        top:15px;
+       
+        font-size: 1rem;
+    }
+    .row-info span{
+        font-size: 1rem;
+    }
+    .row-info div{
+      
+       position: absolute;
+       right: 50px;
+       display: flex;
+       flex-direction: row;
+       align-items: center;
+       justify-content: center;
+    }
+    .row-info button img{
+        width: 20px;
+        height: 20px;
+        
+    }
+   
+    .row-info button{
+        position: absolute;
+        top: 0px;
+        width: 80px;
+        height: 30px;
+        font-size: 1rem;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

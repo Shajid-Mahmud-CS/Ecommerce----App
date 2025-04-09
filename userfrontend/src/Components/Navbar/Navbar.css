@@ -1,0 +1,144 @@
+.navbar{
+    height: 100px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+    padding-left: 50px;
+    padding-right: 50px;
+    align-items: center;
+    width: 100%;
+    border: 2px solid rgb(238, 233, 233);
+    position: relative;
+}
+*{
+    font-size: 1.1rem;
+}
+.icon{
+    height: 60px;
+    width: 60px;
+}
+.icon_2{
+    height: 20px;
+    width: 20px;
+}
+.icon_1{
+    height: 20px;
+    width: 20px;
+}
+.navmenu{
+    padding-left: 50px;
+    box-sizing: border-box;
+    display: flex;
+    width: 50%;
+    column-gap: 30px;
+    justify-content: center;
+    align-items: center;
+  
+}
+.navmenu li{
+   
+    list-style: none;
+   
+}
+.navmenu li div{
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      justify-content: center;
+}
+.one{
+    box-sizing: border-box;
+    width:20% ;
+    display: flex;
+    justify-content: flex-end;
+}
+.two{
+    box-sizing: border-box;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.three{
+    box-sizing: border-box;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(249, 247, 247);
+    border: 1px solid rgb(236, 229, 229);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.side{
+    position: absolute;
+    top:110px;
+    right: 10px;
+    z-index: 9999;
+}
+
+
+/* Mobile Styles (Should Come Last) */
+@media (max-width: 480px) {
+    .navbar {
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-left: 0px;
+        padding-right: 0px;
+       
+    }
+    *{
+        font-size: .8rem;
+    }
+    .icon{
+        height: 30px;
+        width: 30px;
+    }
+    .icon_1{
+        height: 20px;
+        width: 20px;
+    }
+    .icon_2{
+        height: 10px;
+        width: 10px;
+    }
+    .one{
+        
+        width: 5%;
+    
+    }
+    .two{
+        width: 10%;
+    }
+    .three{
+        width: 5%;
+        padding-left: 30px;
+    }
+    .navmenu{
+        box-sizing: border-box;
+        margin: 0px 10px;
+        width: 60%;
+        gap:0px;
+        justify-content: center;
+        padding-left: 0px;
+    }
+    .two button{
+        width: 60px;
+        height: 30px;
+        border-radius: 5px;
+    }
+    .side{
+        position: absolute;
+        top:80px;
+        right: 15px;
+        z-index: 99999;
+    }
+
+}

@@ -1,0 +1,87 @@
+.subscribe{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(223, 222, 222);
+    padding-bottom: 20px;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 10px;
+
+}
+.subscribe p{
+    
+    padding: 2px 0px;
+    margin: 0;
+    text-align: center;
+}
+.mail{
+    padding-top: 20px;
+    
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+
+}
+.mail input{
+    width: 350px;
+    height: 30px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid black;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    font-size: .9rem;
+    padding-left: 10px;
+    
+}
+.mail button{
+    width: 100px;
+    height: 34px;
+    border: 1px solid black;
+    background: black;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    
+    color: white;
+    font-size: .9rem;
+   
+}
+
+@media (max-width:480px){
+    .subscribe{
+        width: 90%;
+    }
+    .subscribe p{
+       font-size: 1rem;
+    }
+    .mail input{
+        width: 200px;
+        height: 25px;
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+        font-size: .8rem;
+        padding-left: 10px;
+        
+    }
+    .mail{
+        padding-top: 15px;
+    }
+    .mail button{
+        width: 100px;
+        height: 27px;
+    
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+        border-top-left-radius: 0px;
+        border-bottom-left-radius: 0px;
+        
+        color: white;
+        font-size: .9rem;
+       
+    }
+}

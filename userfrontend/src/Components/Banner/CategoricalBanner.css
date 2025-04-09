@@ -1,0 +1,27 @@
+
+.banner-slide {
+    height: 300px;
+    object-fit: contain;
+    width: 200px;
+  }
+  .banner-slide img{
+      height: 300px;
+      width: 100%;
+      object-fit: cover;
+  }
+  
+  /*Mobile Screen*/
+  @media (max-width: 480px){
+    .banner-slide {
+      height: 180px;
+      object-fit: contain;
+      width: 200px;
+    }
+    .banner-slide img{
+        height: 180px;
+        width: 100%;
+        object-fit: cover;
+    }
+    
+  }
+  

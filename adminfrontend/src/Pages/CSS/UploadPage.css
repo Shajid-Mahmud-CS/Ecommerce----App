@@ -1,0 +1,160 @@
+.p-Upload{
+    margin-top: 10px;
+    width: 40vw;
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(240, 240, 240);
+    padding-bottom: 20px;
+    border-radius: 20px;
+    
+}
+.q-upload{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+.form{
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.form input{
+    width: 30vw;
+    padding: 10px 10px;
+}
+.hello {
+ padding: 20px 10px;
+}
+.form input{
+    border-radius: 6px;
+    border: 1px solid grey;
+    font-size: 1.1rem;
+}
+.hello input{
+    border: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.submit button{
+    width:30vw ;
+    height: 40px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    border: none;
+    color:white;
+    background-color: black;
+    cursor: pointer;
+}
+p{
+    font-size: 1.2rem;
+}
+
+.box2{
+    width: 30vw;
+    display: flex;
+    column-gap: 0px;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 10px;
+}
+.box2 p{
+    margin: 0;
+    padding: 0;
+}
+.choice {
+    padding-bottom: 10px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+
+/*MOBILE DESIGN */
+@media (max-width:480px){
+    .p-Upload{
+        margin-top: 70px;
+        width: 70vw;
+        padding-top: 10px;
+        background-color: rgb(234, 234, 234);
+        padding-bottom: 20px;
+        border-radius: 10px;
+        
+    }
+    .q-upload{
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      
+    }
+    .form{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        row-gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .form input{
+        width: 80%;
+        padding: 6px 5px;
+    }
+    .hello {
+     padding: 20px 10px;
+    }
+    .form input{
+        border-radius: 6px;
+        border: 1px solid grey;
+        font-size: 1rem;
+    }
+    .hello input{
+       width: 90%;
+       padding-left: 18px;
+       border:none;
+    }
+    .submit button{
+        width:250px ;
+        height: 30px;
+        font-size: 1rem;
+        border-radius: 5px;
+        border: none;
+        color:white;
+        background-color: black;
+        cursor: pointer;
+    }
+    p{
+        font-size: 1rem;
+    }
+    
+    .box2{
+        width: 100%;
+        display: flex;
+        column-gap: 0px;
+        justify-content: flex-start;
+        align-items: center;
+        margin: 0;
+        padding-left: 40px;
+       
+        padding-bottom: 10px;
+    }
+    .box2 p{
+        margin: 0;
+        padding: 0;
+    }
+    .choice {
+        padding-bottom: 10px;
+        width: 50%;
+        display: flex;
+        align-items: center;
+    }
+    
+}

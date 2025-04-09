@@ -1,0 +1,54 @@
+.Upload{
+    width: 100vw;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+.formban{
+    padding:20px 0px;
+    margin-top: 10px;
+    display: flex;
+    width: 20vw;
+    background-color: rgb(245, 244, 244);
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 20vw;
+    border-radius: 10px;
+    row-gap: 0px;
+}
+.box{
+    padding-left: 20px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+.hello1{
+    display: flex;
+    padding-top: 20px;
+    width: 100%;
+    padding-left:20px;
+}
+.upload{
+    padding-top: 20px;
+    display: flex;
+   
+   justify-content: center;
+}
+.upload button{
+    width: 80%;
+   height: 30px;
+   border-radius: 8px;
+   border: none;
+   background-color: black;
+   color: white;
+}
+.box p{
+    padding: 7px 0px;
+    margin: 0;
+}

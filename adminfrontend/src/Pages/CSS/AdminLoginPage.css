@@ -1,0 +1,119 @@
+.admin{
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.info{
+  
+    height: 50vh;
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgb(238, 236, 236);
+    border: 2px solid rgb(241, 241, 241);
+    border-radius: 20px;
+    justify-content: center;
+    
+}
+ img{
+    width: 20px;
+    height: 20px;
+  
+}
+h1{
+    margin: 0;
+    padding: 0;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+span{
+    display: flex; 
+   align-items: center;
+   margin-bottom: 10px;
+   column-gap: 10px;
+}
+span input{
+    height: 40px;
+    width: 30vw;
+    font-size: 1.3rem;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+.but{
+    margin-top: 10px;
+    width: 20vw;
+    height: 40px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/*MOBILE SCREEN*/
+
+@media (max-width:480px){
+    
+
+    .admin{
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        background:linear-gradient(156deg, rgb(16, 16, 255), rgb(216, 216, 216) 45%);
+    }
+    .info{
+        margin-top: 20vh;
+        height: 30vh;
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: rgb(238, 236, 236);
+        border: 2px solid rgb(241, 241, 241);
+        border-radius: 10px;
+        justify-content: center;
+        
+    }
+     img{
+        width: 15px;
+        height: 15px;
+      
+    }
+    h1{
+       
+        font-size: 1rem;
+        font-weight: 400;
+    }
+    span{
+        display: flex; 
+       align-items: center;
+       margin-bottom: 10px;
+       column-gap: 5px;
+    }
+    span input{
+        height: 30px;
+        width: 250px;
+        font-size: 1rem;
+        border: 1px solid grey;
+        border-radius: 5px;
+        outline: none;
+        padding-left: 5px;
+
+    }
+    .but{
+        margin-left: 10px;
+        margin-top: 10px;
+        width: 220px;
+        height: 30px;
+        color: white;
+        background-color: black;
+        border: none;
+        border-radius: 3px;
+        font-size: 1rem;
+        cursor: pointer;
+        padding: 5px 0px;
+    }
+}

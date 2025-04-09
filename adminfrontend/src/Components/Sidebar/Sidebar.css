@@ -1,0 +1,32 @@
+.sidebar{
+    
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 200px;
+    background-color: rgb(245, 240, 240);
+    height: 150px;
+    margin: 0;
+    padding-top: 20px;
+    border-radius: 10px;
+}
+.sidebar-content{
+    color: black;
+}
+
+.sidebar-content img{
+    height: 20px;
+    width: 20px;
+}
+
+.go{
+    padding-left: 10px;
+    padding-bottom: 5px;
+    display: flex;
+    align-items:center;
+    justify-content: flex-start;
+}
+span li{
+  list-style: none;
+  font-size: 1.2rem;
+}
